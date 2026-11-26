@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — the Alvarez household budget book</title>
+<meta name="description" content="HomeLedger is the Alvarez household's budget book: income, spending limits, the full ledger and savings goals for November 2026.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#/overview">
+      <span class="brand-mark">HL</span>
+      <span class="brand-text"><strong>HomeLedger</strong><small>The Alvarez household · November 2026</small></span>
+    </a>
+    <nav class="nav" aria-label="Budget book pages">
+      <a class="nav-link" href="#/overview">Overview</a>
+      <a class="nav-link" href="#/budget">Budget &amp; limits</a>
+      <a class="nav-link" href="#/activity">Ledger</a>
+      <a class="nav-link" href="#/goals">Goals</a>
+    </nav>
+  </div>
+  <p class="motto">Every dollar, written down.</p>
+</header>
+<main id="view" class="view"></main>
+<footer class="site-foot">
+  <p id="foot-note"></p>
+  <p>HomeLedger keeps this household's book on this device only — entries are stored in the browser, never sent anywhere.</p>
+  <button type="button" id="reset-btn">Reset to the November seed book</button>
+</footer>
+</body>
+</html>
